@@ -62,6 +62,6 @@
     </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Pegh" Version="2.0.2690.336" />
+    <PackageReference Include="Pegh" Version="2.0.2693.502" />
   </ItemGroup>
 </Project>
